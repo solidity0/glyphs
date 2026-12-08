@@ -22,13 +22,13 @@
 <main id="top">
   <section class="hero">
     <div class="hero-copy">
-    <p class="eyebrow">Whitelist is open</p>
+    <p class="eyebrow">Uplink open</p>
     <h1><span class="c-name">Glyphs</span></h1>
     <p class="tagline">Abstract machine-interface glyphs. Decode the signal to earn your glyph, then apply for the whitelist.</p>
     <ol class="steps">
       <li><span>1</span>Intercept the signal</li>
-      <li><span>2</span>Get your piece</li>
-      <li><span>3</span>Apply for whitelist</li>
+      <li><span>2</span>Keep a glyph</li>
+      <li><span>3</span>Transmit your request</li>
     </ol>
     <a class="btn primary" href="#play">Intercept the signal</a>
     </div>
@@ -42,7 +42,7 @@
   </section>
 
   <section id="pass" class="panel" hidden>
-    <h2>Your piece</h2>
+    <h2>Decoded glyph</h2>
     <div class="pass">
       <div class="pass-art"><img id="pass-img" alt="Your piece"></div>
       <div class="pass-info">
@@ -58,8 +58,8 @@
   </section>
 
   <section id="apply" class="panel locked">
-    <h2>Apply for whitelist</h2>
-    <p class="hint" id="apply-lock">Play above first. Your piece goes in with your application.</p>
+    <h2>Transmit request</h2>
+    <p class="hint" id="apply-lock">Decode a signal first. Your glyph is attached to the transmission.</p>
     <form id="apply-form" novalidate>
       <label>Wallet address
         <input name="wallet" id="f-wallet" autocomplete="off" spellcheck="false" placeholder="Paste your wallet address" required>
@@ -78,19 +78,19 @@
         <small class="err" data-for="answer"></small>
       </label>
       <label class="hp" aria-hidden="true">Leave empty <input name="website" tabindex="-1" autocomplete="off"></label>
-      <button class="btn primary" type="submit" id="submit">Submit application</button>
+      <button class="btn primary" type="submit" id="submit">Transmit</button>
       <p class="status" id="status" role="status"></p>
     </form>
   </section>
 
   <section id="done" class="panel" hidden>
-    <h2>You're in the queue</h2>
-    <p>Your application for <span class="c-name">Glyphs</span> was received. Results go out on X and Discord.</p>
+    <h2>Transmission received</h2>
+    <p>Request logged. Results will be broadcast on X and Discord.</p>
     <a class="btn primary" id="share-x" target="_blank" rel="noopener">Share on X</a>
   </section>
 </main>
 
-<footer class="foot"><span class="c-name">Glyphs</span> · whitelist</footer>
+<footer class="foot">end of transmission</footer>
 
 <div class="toast" id="toast" role="status"></div>
 <script src="config.js"></script>

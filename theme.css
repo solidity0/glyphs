@@ -52,3 +52,5 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 18px #3dffe
 .log{height:118px;overflow:hidden;padding:10px 14px;font:400 17px/1.25 VT323,monospace;color:#3dffe0bb}
 .log div:last-child::after{content:'_';animation:blinkc .8s steps(1) infinite}
 @media(max-width:820px){.hero{grid-template-columns:1fr}.hero-art{max-width:420px;width:100%;margin:0 auto}}
+/* layout: piece card and application side by side on wide screens */
+@media(min-width:900px){main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:26px;align-items:start}.hero,#play,#done{grid-column:1/-1}#pass .pass{grid-template-columns:1fr}#pass:not([hidden])~#apply{margin-top:26px}}
