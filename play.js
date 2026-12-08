@@ -96,7 +96,7 @@
   }
 
   function pick() {
-    box.innerHTML = '<p class="big">Signal decoded</p><p class="muted">Pick the glyph you want to keep.</p><div class="gl-pick"></div>';
+    box.innerHTML = '<p class="big">Signal decoded</p><p class="muted">Tap the glyph you want to keep. It opens your whitelist application.</p><div class="gl-pick"></div>';
     const wrap = box.querySelector('.gl-pick');
     decoded.forEach((i) => {
       const p = G.generatePiece(i, seed, 'any', { animate: true });
