@@ -26,7 +26,7 @@
     <h1><span class="c-name">Glyphs</span></h1>
     <p class="tagline">Abstract machine-interface glyphs. Pass the access checks, then apply for the whitelist.</p>
     <ol class="steps">
-      <li><span>1</span>Authenticate with Discord</li>
+      <li><span>1</span>Authenticate your X</li>
       <li><span>2</span>Pass the access checks</li>
       <li><span>3</span>Transmit your request</li>
     </ol>
@@ -68,11 +68,7 @@
         <input name="x" id="f-x" autocomplete="off" spellcheck="false" placeholder="@yourhandle" required>
         <small class="err" data-for="x"></small>
       </label>
-      <label>Discord username
-        <input name="discord" id="f-discord" autocomplete="off" spellcheck="false" placeholder="yourname" required>
-        <span class="dc-field" id="dc-field" hidden></span>
-        <small class="err" data-for="discord"></small>
-      </label>
+
       <label><span id="q-label">Why do you want a Glyph?</span>
         <textarea name="answer" id="f-answer" rows="3" maxlength="500" required></textarea>
         <small class="err" data-for="answer"></small>
@@ -85,7 +81,7 @@
 
   <section id="done" class="panel" hidden>
     <h2>Transmission received</h2>
-    <p>Request logged. Results will be broadcast on X and Discord.</p>
+    <p>Request logged. Results will be broadcast on X.</p>
     <a class="btn primary" id="share-x" target="_blank" rel="noopener">Share on X</a>
   </section>
 </main>
