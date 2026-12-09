@@ -127,3 +127,20 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 18px #3dffe
   .dc-top span{max-width:none}
 }
 .top .mu-btn{--mu-slash-bg:#000}
+/* ===== layout v2: a terminal side rail on wide screens (name at the top, sound + login at the bottom), split hero ===== */
+@media(min-width:1000px){
+  .top{position:fixed;top:0;left:0;bottom:0;width:190px;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:12px;padding:22px 16px;border-bottom:0;border-right:1px solid #3dffe033;background:#010304}
+  .top .brand{font-size:30px;writing-mode:horizontal-tb;margin-bottom:6px}
+  .top .brand::after{content:'_';animation:blinkc 1s steps(1) infinite}
+  .top .social:empty{display:none}
+  .top .mu-btn{margin:auto 0 0!important;justify-content:flex-start}
+  .top .dc-top{margin:0!important;justify-content:flex-start}
+  .top .dc-top span{max-width:none}
+  body{padding-left:190px}
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;text-align:left!important;justify-items:stretch!important;align-items:center}
+  .hero .tagline{margin-left:0!important}
+  .hero .steps{margin-left:0!important;align-items:flex-start}
+  .hero-art{justify-self:end}
+}
+@keyframes blinkc{50%{opacity:0}}
+@media(min-width:1000px){.top .mu-btn{white-space:nowrap;font-size:18px;padding:6px 8px;gap:6px}.top .mu-btn .mu-t{display:inline!important}}
