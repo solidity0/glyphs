@@ -126,3 +126,4 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 18px #3dffe
   .dc-top{font-size:18px;letter-spacing:0;padding:6px 8px}
   .dc-top span{max-width:none}
 }
+.top .mu-btn{--mu-slash-bg:#000}
