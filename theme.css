@@ -111,3 +111,9 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 18px #3dffe
 #tasks .btn{border-radius:0}#tasks .rq-input{background:#000;color:var(--accent);border:1px solid #3dffe055;border-radius:0}
 #tasks .rq-code{border-radius:0;color:var(--accent);text-shadow:0 0 6px var(--accent)}
 #tasks .req-n{white-space:nowrap;min-width:26px}
+
+#tasks .req.wait .req-mark::after{content:'[ IDLE ]';color:#3dffe066}
+#tasks .req.doing .req-mark{border:0;animation:none}
+#tasks .req.doing .req-mark::after{content:'[ BUSY ]';color:#ffd24d;text-shadow:0 0 6px #ffd24d;animation:gl-blink 1s steps(2) infinite}
+#tasks .req.doing .req-n{color:#ffd24d}
+@keyframes gl-blink{50%{opacity:.35}}
