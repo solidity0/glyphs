@@ -75,3 +75,24 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 18px #3dffe
 #pass .traits li{display:flex;align-items:baseline;gap:8px;padding:5px 2px;border:0;border-bottom:1px dashed #3dffe022;font:14px 'IBM Plex Mono',monospace}
 #pass .traits li::before{content:'>';color:var(--accent)}
 #pass .traits b{display:inline;flex:1;font-size:11px}
+/* ---- Discord, terminal style: a shell session ---- */
+.dc-top{background:transparent;color:var(--accent);border:1px solid var(--accent);border-radius:0;box-shadow:0 0 10px #3de0ff33;font:400 20px/1 VT323,monospace;letter-spacing:.06em}
+.dc-top svg{display:none}.dc-top span::before{content:'> '}
+.dc-top img{border-radius:0;image-rendering:pixelated;filter:grayscale(1) sepia(1) hue-rotate(130deg) saturate(3)}
+#me .me-card{display:block;max-width:600px;text-align:left;border:1px solid #3dffe040;background:#010406;padding:16px 18px;font:14px/1.7 'IBM Plex Mono',monospace}
+#me .me-card::before{content:'$ whoami';display:block;color:#3dffe0aa;margin-bottom:6px}
+#me .me-av{float:left;width:56px;height:56px;margin:0 14px 6px 0;border-radius:0;box-shadow:none;border:1px solid var(--accent);image-rendering:pixelated;filter:grayscale(1) sepia(1) hue-rotate(130deg) saturate(3)}
+#me .me-who b{font:400 26px/1 VT323,monospace;color:var(--accent)}
+#me .me-server{border-radius:0!important;font-family:'IBM Plex Mono',monospace!important}
+#me .me-status{clear:both;margin-top:12px;border:0;border-left:3px solid currentColor;border-radius:0;padding:4px 12px;background:#3dffe00d}
+#me .me-status b{font:400 24px/1 VT323,monospace;text-transform:uppercase}#me .me-status b::before{content:'STATUS: '}
+#me .me-status.wait b::after,#me .me-status.none b::after{content:'_';animation:blinkc 1s steps(1) infinite}
+#me .me-steps{display:block;max-width:600px;text-align:left;font:13px/1.8 'IBM Plex Mono',monospace}
+#me .me-steps li{display:block;border:0;border-radius:0;padding:0;opacity:.5}
+#me .me-steps li::before{content:'[ ] '}#me .me-steps li.ok{opacity:1}#me .me-steps li.ok::before{content:'[x] ';color:var(--accent)}
+.dc-btn{background:transparent;color:var(--accent);border:1px solid var(--accent);border-radius:0;box-shadow:0 0 18px #3de0ff33,inset 0 0 12px #3de0ff22;font:400 24px/1 VT323,monospace;letter-spacing:.08em}
+.dc-btn:hover{background:var(--accent);color:#010304}.dc-btn svg{display:none}
+.dc-field.on{border:1px solid var(--accent);border-radius:0;background:#010406;font-family:'IBM Plex Mono',monospace}
+.dc-field.on img{border-radius:0;image-rendering:pixelated;filter:grayscale(1) sepia(1) hue-rotate(130deg) saturate(3)}
+.dc-field.on b{font:400 22px/1 VT323,monospace;color:var(--accent)}.dc-field.on b::before{content:'session: '}
+.dc-switch{border-radius:0;font-family:'IBM Plex Mono',monospace}
