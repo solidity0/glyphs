@@ -62,3 +62,16 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 18px #3dffe
 .hero-art{max-width:560px;width:100%;justify-self:center}
 .steps{align-items:center}
 .steps{width:max-content;max-width:100%;margin-left:auto;margin-right:auto;align-items:flex-start;text-align:left}
+/* result card: scope brackets round the image, a terminal label, traits as a readout */
+#pass .pass-card{padding:12px;background:
+  linear-gradient(var(--accent),var(--accent)) 0 0/22px 2px no-repeat,linear-gradient(var(--accent),var(--accent)) 0 0/2px 22px no-repeat,
+  linear-gradient(var(--accent),var(--accent)) 100% 0/22px 2px no-repeat,linear-gradient(var(--accent),var(--accent)) 100% 0/2px 22px no-repeat,
+  linear-gradient(var(--accent),var(--accent)) 0 100%/22px 2px no-repeat,linear-gradient(var(--accent),var(--accent)) 0 100%/2px 22px no-repeat,
+  linear-gradient(var(--accent),var(--accent)) 100% 100%/22px 2px no-repeat,linear-gradient(var(--accent),var(--accent)) 100% 100%/2px 22px no-repeat}
+#pass .pass-tag{left:22px;top:22px;padding:4px 8px;font:400 20px/1 VT323,monospace;letter-spacing:.1em;text-transform:uppercase;color:#010304;background:var(--accent)}
+#pass .pass-tag::before{display:inline;content:'\25AE  '}
+#pass .pass-name::after{content:'_';animation:blinkc 1s steps(1) infinite}
+#pass .traits{grid-template-columns:1fr;gap:0}
+#pass .traits li{display:flex;align-items:baseline;gap:8px;padding:5px 2px;border:0;border-bottom:1px dashed #3dffe022;font:14px 'IBM Plex Mono',monospace}
+#pass .traits li::before{content:'>';color:var(--accent)}
+#pass .traits b{display:inline;flex:1;font-size:11px}
