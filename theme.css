@@ -117,3 +117,12 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 18px #3dffe
 #tasks .req.doing .req-mark::after{content:'[ BUSY ]';color:#ffd24d;text-shadow:0 0 6px #ffd24d;animation:gl-blink 1s steps(2) infinite}
 #tasks .req.doing .req-n{color:#ffd24d}
 @keyframes gl-blink{50%{opacity:.35}}
+/* music: a terminal flag, [ audio.sys ] */
+.top .mu-btn{border:1px solid #3dffe055;border-radius:0;font:400 20px/1 VT323,monospace;letter-spacing:.08em;padding:5px 10px;background:#000;opacity:1;color:var(--accent)}
+.top .mu-btn .mu-t::before{content:'[ '}.top .mu-btn .mu-t::after{content:' ]'}
+.top .mu-btn.on{box-shadow:0 0 14px #3dffe055;border-color:var(--accent)}
+@media(max-width:520px){
+  .top .brand{font-size:22px;letter-spacing:.12em}
+  .dc-top{font-size:18px;letter-spacing:0;padding:6px 8px}
+  .dc-top span{max-width:none}
+}
