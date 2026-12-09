@@ -96,3 +96,18 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 18px #3dffe
 .dc-field.on img{border-radius:0;image-rendering:pixelated;filter:grayscale(1) sepia(1) hue-rotate(130deg) saturate(3)}
 .dc-field.on b{font:400 22px/1 VT323,monospace;color:var(--accent)}.dc-field.on b::before{content:'session: '}
 .dc-switch{border-radius:0;font-family:'IBM Plex Mono',monospace}
+/* ---- requirements: a diagnostics readout ---- */
+#tasks .reqs{gap:0;border:1px solid #3dffe040;background:#010406;padding:8px 0}
+#tasks .req{border:0;border-radius:0;background:none;border-bottom:1px dashed #3dffe022;padding:12px 16px;font-family:'IBM Plex Mono',monospace}
+#tasks .req:last-child{border-bottom:0}
+#tasks .req-n{border:0;border-radius:0;width:auto;height:auto;opacity:.6;color:var(--accent);font:400 20px/1 VT323,monospace}#tasks .req-n::before{content:'0'}
+#tasks .req-label{font:400 22px/1 VT323,monospace;color:#e4fffb;letter-spacing:.04em}
+#tasks .req-hint{font-size:12px;color:#9fe9df}
+#tasks .req-mark{width:auto;height:auto;border:0;border-radius:0;background:none!important;font:400 20px/1 VT323,monospace;letter-spacing:.08em}
+#tasks .req-mark::after{content:'[ .... ]';color:#3dffe066}
+#tasks .req.ok .req-mark::after{content:'[ PASS ]';color:#3dffa0;text-shadow:0 0 6px #3dffa0}
+#tasks .req.no .req-mark::after{content:'[ FAIL ]';color:#ff4d6a;text-shadow:0 0 6px #ff4d6a}
+#tasks .req.ok .req-n{color:#3dffa0}
+#tasks .btn{border-radius:0}#tasks .rq-input{background:#000;color:var(--accent);border:1px solid #3dffe055;border-radius:0}
+#tasks .rq-code{border-radius:0;color:var(--accent);text-shadow:0 0 6px var(--accent)}
+#tasks .req-n{white-space:nowrap;min-width:26px}

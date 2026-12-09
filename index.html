@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Glyphs — Whitelist</title>
-<meta name="description" content="Abstract machine-interface glyphs. Decode the signal to earn your glyph, then apply for the whitelist.">
+<meta name="description" content="Abstract machine-interface glyphs. Pass the access checks, then apply for the whitelist.">
 <meta property="og:title" content="Glyphs — Whitelist">
-<meta property="og:description" content="Abstract machine-interface glyphs. Decode the signal to earn your glyph, then apply for the whitelist.">
+<meta property="og:description" content="Abstract machine-interface glyphs. Pass the access checks, then apply for the whitelist.">
 <meta name="theme-color" content="#070a0f">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>:root{--accent:#3de0ff;--accent-2:#8a7dff;--bg:#070a0f;}</style>
@@ -24,13 +24,13 @@
     <div class="hero-copy">
     <p class="eyebrow">Uplink open</p>
     <h1><span class="c-name">Glyphs</span></h1>
-    <p class="tagline">Abstract machine-interface glyphs. Decode the signal to earn your glyph, then apply for the whitelist.</p>
+    <p class="tagline">Abstract machine-interface glyphs. Pass the access checks, then apply for the whitelist.</p>
     <ol class="steps">
-      <li><span>1</span>Intercept the signal</li>
-      <li><span>2</span>Keep a glyph</li>
+      <li><span>1</span>Authenticate with Discord</li>
+      <li><span>2</span>Pass the access checks</li>
       <li><span>3</span>Transmit your request</li>
     </ol>
-    <a class="btn primary" href="#play">Intercept the signal</a>
+    <a class="btn primary" href="#tasks">Run access checks</a>
     </div>
     <div class="hero-art" id="hero-art" aria-hidden="true"></div>
   </section>
@@ -46,33 +46,19 @@
     <div class="row me-actions"><a class="btn primary" id="me-go" href="#play"></a><button class="btn ghost" type="button" id="me-out">Log out</button></div>
   </section>
 
-  <section id="play" class="panel">
-    <h2>Intercept the signal</h2>
-    <p class="hint" id="play-hint">A glyph flashes for a moment, then the signal drops. Pick it from memory out of look-alike decoys. 3 signals, each faster with more decoys. 2 lives.</p>
-    <div id="stage" class="stage"></div>
+
+  <section id="tasks" class="panel">
+    <h2>access.checks</h2>
+    <p class="hint">Each check runs against your accounts. All must pass to open the uplink.</p>
+    <ol class="reqs" id="reqs"></ol>
+    <p class="fine reqs-note" id="reqs-note"></p>
   </section>
 
-  <section id="pass" class="panel" hidden>
-    <div class="pass">
-      <div class="pass-card">
-        <h2 class="pass-tag">Decoded glyph</h2>
-        <div class="pass-art"><img id="pass-img" alt="Your piece"></div>
-      </div>
-      <div class="pass-info">
-        <p class="pass-name" id="pass-name"></p>
-        <ul class="traits" id="pass-traits"></ul>
-        <p class="fine">A preview from the real <span class="c-name">Glyphs</span> generator. It isn't the final mint.</p>
-        <div class="row">
-          <button class="btn" id="save-png" type="button">Save image</button>
-          <button class="btn ghost" id="replay" type="button">Play again</button>
-        </div>
-      </div>
-    </div>
-  </section>
+
 
   <section id="apply" class="panel locked" hidden>
     <h2>Transmit request</h2>
-    <p class="hint" id="apply-lock">Decode a signal first. Your glyph is attached to the transmission.</p>
+    <p class="hint" id="apply-lock">All access checks must pass before the uplink opens.</p>
     <form id="apply-form" novalidate>
       <label>Wallet address
         <input name="wallet" id="f-wallet" autocomplete="off" spellcheck="false" placeholder="Paste your wallet address" required>
@@ -111,6 +97,6 @@
 <script src="engine.js"></script>
 <script src="app.js"></script>
 <script src="hero.js"></script>
-<script src="play.js"></script>
+
 </body>
 </html>

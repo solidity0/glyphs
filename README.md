@@ -1,6 +1,6 @@
 # Glyphs — whitelist
 
-Whitelist site for Glyphs. Visitors play with the real Glyphs generator (Intercept the signal), get their own piece, and apply with their wallet address, X handle, Discord username and a short answer. Applications go to a Google Sheet.
+Whitelist site for Glyphs. Visitors play with the real Glyphs generator (Authenticate with Discord), get their own piece, and apply with their wallet address, X handle, Discord username and a short answer. Applications go to a Google Sheet.
 
 Setup (Google Sheet, settings, renaming, custom domain): see [SETUP.md](SETUP.md).
 
