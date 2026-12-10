@@ -16,6 +16,9 @@
     setTimeout(() => line('  core=' + p.traits.core + ' glitch=' + p.traits.glitch), 700);
     i += 7;
   }
+  WL.gen = G;
+  WL.pool = (n) => Array.from({ length: n }, () => { const idx = 1 + (WL.rnd() % 4000), p = G.generatePiece(idx, seed, 'any', { animate: true });
+    return { name: G.characterName(idx, seed), sub: 'Glyph #' + idx, id: seed + ':' + idx, svg: p.svg, traits: p.traits, rarity: p.rarity }; });
   line('> booting decoder…');
   show(); setInterval(show, 3600);
 })();
