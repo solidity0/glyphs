@@ -144,3 +144,12 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 18px #3dffe
 }
 @keyframes blinkc{50%{opacity:0}}
 @media(min-width:1000px){.top .mu-btn{white-space:nowrap;font-size:18px;padding:6px 8px;gap:6px}.top .mu-btn .mu-t{display:inline!important}}
+
+/* trait drop-down: a terminal command line with a blinking cursor; [+] / [-] to expand */
+.tv-sum{background:transparent;color:var(--accent);border:1px solid var(--accent);border-radius:0;font:400 22px/1 VT323,monospace;letter-spacing:.04em;text-transform:uppercase;padding:10px 12px;text-shadow:0 0 8px color-mix(in srgb,var(--accent) 60%,transparent)}
+.tv-sum-t::before{content:'> '}.tv-sum-t::after{content:'_';animation:gcur 1s steps(2) infinite}
+@keyframes gcur{50%{opacity:0}}
+.tv-sum-n{font:400 13px 'IBM Plex Mono',monospace;color:#9fe9df;opacity:.7}
+.tv-sum::after{border:0;width:auto;height:auto;transform:none;content:'[+]';font:400 22px/1 VT323,monospace}
+.tv-more[open]>.tv-sum::after{content:'[-]';transform:none}
+.tv-more[open]>.tv-sum{background:color-mix(in srgb,var(--accent) 12%,transparent)}
